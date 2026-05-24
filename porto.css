@@ -1,0 +1,31 @@
+@media (max-width:768px){
+
+    body{
+        overflow:auto;
+    }
+
+    .container{
+        justify-content:center;
+        padding:20px;
+    }
+
+    .card{
+        width:100%;
+        max-width:400px;
+    }
+
+    .coding-girl{
+        display:none;
+    }
+
+    .planet{
+        width:180px;
+        height:180px;
+        right:-60px;
+        top:-60px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+}
